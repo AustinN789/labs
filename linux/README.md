@@ -11,7 +11,7 @@ Windows laptop -> WSL -> Ubuntu -> nginx (port 80)
 - **chmod 640 instead of 644:** the last digit controls access for other users. With 640, the owner can read and write, the group can read, and others have no access. With 644, others can also read the file.
 
 ## What AI helped with
-Claude explained the concepts, drafted this template, and translated my answers from Vietnamese. I ran every command myself.
+Claude explained the concepts. I ran every command myself.
 
 ## What I learned
 - **404 vs connection refused:** a 404 means the server is running but the page does not exist. Connection refused means nothing is listening on that port, for example because nginx is stopped.
