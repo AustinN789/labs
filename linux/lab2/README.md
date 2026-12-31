@@ -19,7 +19,7 @@ I removed the bad file, ran `nginx -t` again, started nginx, and confirmed the s
 - Test the configuration before starting the service.
 
 ## What AI helped with
-Claude designed the exercise, explained the commands, and wrote this README in English from my results and answers. I ran every command myself.
+Claude designed the exercise. I ran every command myself.
 
 ## What I learned
 - `nginx -t` shows the file and line of an error without stopping a running site, so I should run it before every restart.
